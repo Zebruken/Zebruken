@@ -4,7 +4,7 @@ I help people and teams put AI to work: AI enablement, AI transformation and AI
 operations. I build working systems with Claude, and I set them up so anything
 that sends, publishes or deletes waits for a human OK.
 
-Centralia, Washington ·
+Greater Seattle Area ·
 [Portfolio](https://isaacfreeman.nekurbez.com) ·
 [LinkedIn](https://www.linkedin.com/in/isaacfreemandv/)
 
